@@ -1,0 +1,238 @@
+@charset "utf-8";
+* {
+	padding: 0;
+	margin: 0;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+#contenedor {
+	width: 1515px;
+	height: 900px;
+	background-color: #878787;
+	margin-left: auto;
+	margin-right: auto;
+	
+}
+#contenedor header {
+	width: 1515px;
+	height: 350px;
+	float: left;
+	background-color: #4D4D4D;
+	text-align: center;
+	color: #FFFFFF;
+	line-height: 100px;
+	background-image: url(../imagenes/banner.png);
+	background-position: center center;
+	background-size: cover;
+	background-repeat: repeat-x;
+}
+#contenedor nav {
+	width: 1515px;
+	height: 30px;
+	float: left;
+	background-color: #302F2F;
+}
+#contenedor nav ul {
+	list-style-type: none;
+}
+nav ul li {
+	float: left;
+	height: 30px;
+	width: 312px;
+	line-height: 30px;
+	margin-left: 26px;
+	text-align: center;
+}
+ul li a {
+	color: #FFFFFF;
+	text-decoration: none;
+	text-align: center;
+	margin-left: 300px;
+	margin-right: 500px;
+}
+ul li a:hover  {
+	color: #8F8F8F;
+	text-decoration: none;
+}
+
+
+
+#contenedor main {
+	width: 1515px;
+	height: 670px;
+	float: left;
+	background-color: #B5B5B5;
+}
+#contenedor main h1 {
+	text-align: center;
+	color: #FFFFFF;
+}
+#contenedor main table {
+	margin-left: 500px;
+	margin-right: 500px;
+	background-color: #8C0204;
+	color: #FFFFFF;
+	text-align: center;
+
+}
+tbody tr .diferente {
+	font-style: italic;
+}
+#contenedor main h4 {
+	text-align: center;
+	text-transform: uppercase;
+	margin-left: 500px;
+	margin-right: 500px;
+	margin-top: 65px;
+}
+
+
+
+
+.carousel-inner .carousel-item.active img {
+	margin-left: 380px;
+	margin-right: 500px;
+}
+#contenedor #miembros #carouselExampleIndicators1 {
+	margin-left: 250px;
+	margin-right: 250px;
+	margin-top: 28px;
+}
+
+
+#contenedor main p {
+	text-align: center;
+	margin-left: 200px;
+	margin-right: 200px;
+	margin-top: 25px;
+}
+
+#contenedor footer {
+	width: 1515px;
+	height: 120px;
+	float: left;
+	background-color: #000000;
+}
+#miembros {
+}
+#contenedor #miembros iframe {
+	margin-left: 119px;
+}
+#contenedor #miembros h1 {
+	text-transform: uppercase;
+	color: #E30002;
+	text-align: left;
+	float: right;
+	padding-left: 0px;
+	margin-right: 60px;
+	margin-top: 83px;
+}
+#contenedor #miembros .texto {
+	margin-right: 60px;
+	text-align: right;
+	float: right;
+	max-width: 500px;
+	margin-top: -183px;
+
+}
+#contenedor #miembros .texto2 {
+	max-width: 500px;
+	float: right;
+	margin-right: 60px;
+	margin-top: -115px;
+}
+#contenedor #miembros iframe {
+	margin-top: -15px;
+}
+#contenedor #miembros .titulito {
+	margin-top: 33px;
+	margin-right: 60px;
+}
+#contenedor #miembros .texto3 {
+	margin-top: 82px;
+	max-width: 500px;
+	float: right;
+	text-align: right;
+	margin-right: -79px;
+}
+#contenedor footer .youtube-btn {
+	display: inline-block;
+	padding: 12px 20px;
+	background-color: #ff0000;
+	color: white;
+	text-decoration: none;
+	border-radius: 8px;
+	font-weight: bold;
+	transition: 0.3s;
+	margin-top: 29px;
+	margin-left: 519px;
+}
+#contenedor #miembros .texto4 {
+	max-width: 500px;
+	text-align: right;
+	float: right;
+	margin-right: 60px;
+	margin-top: -129px;
+}
+
+
+.youtube-btn:hover {
+	background-color: #cc0000;
+	margin-left: 115px;
+}
+#contenedor footer .youtube-btn {
+	margin-left: 683px;
+}
+
+
+.social-icons {
+	display: flex;
+	gap: 15px;
+	margin-left: 158px;
+    }
+
+    .social-icons a {
+      width: 55px;
+      height: 55px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      color: white;
+      font-size: 26px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .instagram {
+	background: #E1306C;
+	margin-left: 362px;
+	margin-top: -40px;
+    }
+
+    .tiktok {
+	background: #DC1B1E;
+	margin-top: -40px;
+	margin-left: 333px;
+    }
+#contenedor #miembros .cuadro {
+	margin-left: 211px;
+	margin-top: 18px;
+	background-color: #D0CDCD;
+	color: #6B0066;
+}
+#contenedor #miembros .cuadro2 {
+	float: none;
+	margin-top: -250px;
+	margin-left: 800px;
+	color: #6B0066;
+	background-color: #D0CDCD;
+}
